@@ -254,7 +254,7 @@ for n in [10, 100, 1000]:
 
 ---
 
-## $O(\log n)$ — Zahlenraten
+## $O(log n)$ — Zahlenraten
 
 ```python
 def zahl_raten(n, geheimzahl):
@@ -298,39 +298,8 @@ def zahl_raten(n, geheimzahl):
 | 1 Mio. | 20 | 1 Mio. | 1 Billion |
 
 
-
 ---
-
 ## Vereinfachen
-
-- $n^2 + 3n + 2$ → $O(n^2)$
-- $5n$ → $O(n)$
-
-
-
-Zwei Regeln:
-
-1. Nur der am schnellsten wachsende Term zählt.
-2. Konstante Faktoren fallen weg.
-
-Big O interessiert sich nur dafür, was bei sehr großen `n` passiert. Wenn ein Algorithmus aus mehreren Teilen besteht, bestimmt der langsamste Teil das Ergebnis.
-
----
-
-## Warum darf man das?
-
-| n | $\frac{n^2 + 3n + 2}{n^2}$ |
-|---|---|
-| 10 | 1,32 |
-| 100 | 1,03 |
-| 1.000 | 1,003 |
-| 1 Mio. | 1,000003 |
-
-
-Wir vergleichen den genauen Wert mit $n^2$ allein. Je größer `n` wird, desto näher rückt das Verhältnis an 1. Die Terme $3n$ und $2$ spielen am Ende keine Rolle mehr.
-
-In der Mathematik nennt man das **asymptotisches Verhalten**: Uns interessiert nur, was passiert, wenn `n` gegen unendlich geht.
-
 ---
 
 ## Größte Zahl: langsam
@@ -384,6 +353,39 @@ Gemessen mit `list(range(1000))`. Die größte Zahl steht ganz hinten, das ist d
 Beide Varianten haben Space Complexity $O(1)$, denn sie brauchen nur ein paar Variablen.
 
 ---
+---
+
+## Vereinfachen
+
+- $n^2 + 3n + 2$ → $O(n^2)$
+- $5n$ → $O(n)$
+
+
+
+Zwei Regeln:
+
+1. Nur der am schnellsten wachsende Term zählt.
+2. Konstante Faktoren fallen weg.
+
+
+Big O interessiert sich nur dafür, was bei sehr großen `n` passiert. Wenn ein Algorithmus aus mehreren Teilen besteht, bestimmt der langsamste Teil das Ergebnis.
+
+---
+
+## Warum darf man das?
+
+| n | $\frac{n^2 + 3n + 2}{n^2}$ |
+|---|---|
+| 10 | 1,32 |
+| 100 | 1,03 |
+| 1.000 | 1,003 |
+| 1 Mio. | 1,000003 |
+
+
+Wir vergleichen den genauen Wert mit $n^2$ allein. Je größer `n` wird, desto näher rückt das Verhältnis an 1. Die Terme $3n$ und $2$ spielen am Ende keine Rolle mehr.
+
+In der Mathematik nennt man das **asymptotisches Verhalten**: Uns interessiert nur, was passiert, wenn `n` gegen unendlich geht.
+
 
 ## Quiz (1/2)
 
