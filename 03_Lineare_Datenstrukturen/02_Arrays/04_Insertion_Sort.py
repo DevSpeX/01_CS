@@ -9,7 +9,7 @@ Funktionsweise:
 - Baue einen sortierten Bereich von links nach rechts auf, ein Element nach dem anderen
 - Nimm das nächste unsortierte Element und verschiebe größere Elemente nach rechts, um Platz zu machen
 - Füge das Element an seiner korrekten Position im sortierten Bereich ein
-- Bester Fall O(n) — wenn bereits sortiert, bleibt jedes Element einfach an seinem Platz
+- Bester Fall O(n), wenn bereits sortiert, bleibt jedes Element einfach an seinem Platz
 """
 
 """
@@ -20,8 +20,8 @@ Komplexität
 | Average | O(n²)| O(1)     |
 | Worst   | O(n²)| O(1)     |
 
-Bester Fall (Best Case): Array ist bereits sortiert — jedes Element ist bereits an seinem Platz, keine Verschiebungen nötig
-Schlechtester Fall (Worst Case): Array ist umgekehrt sortiert — jedes Element muss den ganzen Weg nach vorne verschoben werden
+Bester Fall (Best Case): Array ist bereits sortiert, jedes Element ist bereits an seinem Platz, keine Verschiebungen nötig
+Schlechtester Fall (Worst Case): Array ist umgekehrt sortiert, jedes Element muss den ganzen Weg nach vorne verschoben werden
 """
 
 unsorted_array = [5, 1, 4, 2, 8]
